@@ -1,7 +1,6 @@
 # Claude — Start Here
 
-This repository contains a curated, public-safe collaboration memory for working with the user across AI assistants.
-
+This repository contains a curated, public-safe collaboration memory for working with the user across AI assistants4. [DECISIONS.md](DECISIONS.md) — decisions, reasons, status, next actions.
 ## Read in this order
 1. [USER-CONTEXT.md](USER-CONTEXT.md) — collaboration principles and decision style.
 2. [PROJECTS.md](PROJECTS.md) — durable project goals and current status.
